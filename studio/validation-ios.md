@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `rescene-with.ktheme` (`ios-ktheme`)
-- **검사 시각**: 2026-12-16T08:18:13.085Z
+- **검사 시각**: 2026-12-16T10:30:26.126Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 4건 / 통과 88건
 
 ## 메타데이터
 - 이름: RESCENE With · Silver Wing
 - ID: `com.kakao.talk.theme.rescenewith`
-- 버전: 1.0.0
+- 버전: 1.0.1
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세

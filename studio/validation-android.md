@@ -1,7 +1,7 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `rescene-with-android.zip` (`android-project`)
-- **검사 시각**: 2026-12-16T08:18:13.128Z
+- **검사 시각**: 2026-12-16T10:30:26.202Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 0건 / 통과 11건
 
 ## 메타데이터

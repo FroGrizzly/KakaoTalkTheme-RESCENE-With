@@ -15,6 +15,7 @@
 
 ## 구성
 
-- 1.0.0 · `com.kakao.talk.theme.rescenewith`
+- iOS 1.0.1 · Android 1.0.0 · `com.kakao.talk.theme.rescenewith`
+- iOS 1.0.1에서 리퀴드 글래스의 밝은 입력창에 맞춰 입력 글자와 안내 문구를 짙은 청회색으로 바꿨습니다. 일반 입력창에는 펄 화이트 배경을 사용합니다. Android는 기존 버전을 그대로 사용하시면 됩니다.
 - [Android 프로젝트](android/) · [Studio 원본](studio/rescene-with-studio.json) · [그림과 출처](CREDITS.md)
 - [iOS 검사](studio/validation-ios.md) · [Android 검사](studio/validation-android.md) · [Studio 복원 검사](studio/validation-studio.md)
