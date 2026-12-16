@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "RESCENE With · Silver Wing",
+  "summary": "리센느 〈With〉의 군무를 다섯 깃털과 리본으로 그린 아르누보 테마입니다. 달과 별이 감싼 W 위에서 날개 모양 암호 표시가 한 칸씩 채워집니다.",
+  "tags": ["RESCENE", "리센느", "With", "위드", "PULSE", "Silver Wing", "아르누보", "무하", "천사", "날개", "라이트"],
+  "kthemePath": "ios/rescene-with.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "profile": "previews/default-profile.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
